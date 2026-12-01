@@ -1,10 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Rudraksh Saini — Creative engineer building 3D worlds in the browser" src="./assets/banner-dark.svg" width="100%" />
-</picture>
+<p align="center">
+  <img src="./assets/banner.jpg" alt="Rudraksh Saini — Creative engineer building 3D worlds in the browser" width="100%" />
+</p>
 
-<br />
+### Rudraksh Saini · Creative Engineer
 
 I build **realtime 3D environments that run smoothly in the browser**, custom GLSL shaders, tactile motion systems, and interactive websites built from a blank file. I also run **[Redowl Design Studio](https://redowl.studio)**, where we design and engineer custom web experiences from scratch.
 
